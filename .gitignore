@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Data files (too large for GitHub)
+*.xlsx
+*.csv
+bank_*.xlsx
+
+# Logs
+*.log
+download_log.txt
+download_output.log
+download_error.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
