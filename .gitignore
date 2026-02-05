@@ -27,3 +27,7 @@ download_error.log
 .idea/
 *.swp
 *.swo
+
+# Archives and change reports
+archives/
+change_reports/
